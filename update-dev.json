@@ -1,9 +1,9 @@
 {
-  "versionCode": 47,
+  "versionCode": 48,
   "versionName": "2.0",
   "apkUrl": "https://github.com/dimc48/driveos-releases/releases/download/v2.0/DriveOS_CarLauncher_2.0_TESTER.apk",
-  "assetUrl": "https://api.github.com/repos/dimc48/driveos-releases/releases/assets/916242841",
+  "assetUrl": "https://api.github.com/repos/dimc48/driveos-releases/releases/assets/916311816",
   "changelog": "Тестовая версия от 21.12.2026",
-  "sizeBytes": 23559377,
+  "sizeBytes": 23565131,
   "forceUpdate": false
 }
